@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 0,
+    "width": 750,
+    "height": 1000,
+    "isRotated": false,
+    "originalWidth": 750,
+    "originalHeight": 1000
+  },
+  "imagePath": "image-targets/QR_Sole_luminance.jpg",
+  "metadata": null,
+  "name": "QR_Sole",
+  "resources": {
+    "originalImage": "QR_Sole_original.jpg",
+    "croppedImage": "QR_Sole_cropped.jpg",
+    "thumbnailImage": "QR_Sole_thumbnail.jpg",
+    "luminanceImage": "QR_Sole_luminance.jpg"
+  },
+  "created": 1797271076641,
+  "updated": 1797271076641
+}
